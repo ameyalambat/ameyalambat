@@ -1,16 +1,9 @@
-# Hey, I'm [Ameya](https://www.ameyalambat.com/)
+# [ameya](https://ameyalambat.com/)
 
-Research @ [ASU](https://www.asu.edu/) · Eng @ [PayPal](https://www.paypal.com/), [Onshape](https://www.onshape.com/), [Corsair](https://www.corsair.com/)
+Deploying AI agents in healthcare at [Sully](https://www.sully.ai/). Before that, stops at PayPal, Onshape, Corsair, and ASU.
 
-### Building
+Used to compete internationally in rock climbing. These days, mostly building.
 
-- 🔗 **[DevGraph](https://github.com/ameyalambat/devgraph)** — The universal context layer for your code
-- 🍎 **[SwiftUI Skills](https://github.com/ameyalambat/swiftui-skills)** — AI agent skills for idiomatic SwiftUI from Apple's Xcode docs
-- 🌘 **[Dark Docs 2.0](https://darkdocs.ameyalambat.com)** — The dark theme for Google Docs that they forgot to add
-- 🔍 **[API Hover](https://apihover.ameyalambat.com)** — See API calls tied to UI interactions
+People keep telling me I've done some unusual things. If you're a founder or investor, read [Prior Convictions](https://ameyalambat.com/prior-convictions).
 
-Ex-pro rock climber.
-
----
-
-[X](https://x.com/lambatameya) · [LinkedIn](https://www.linkedin.com/in/ameyalambat/) · [Website](https://www.ameyalambat.com/)
+[email](mailto:me@ameyalambat.com) · [x](https://x.com/ameyalambat) · [linkedin](https://www.linkedin.com/in/ameyalambat/) · [instagram](https://www.instagram.com/ameyalambat128/) · [spotify](https://open.spotify.com/user/b6l1v019zfzwmjp3w9gs8vlpn)
